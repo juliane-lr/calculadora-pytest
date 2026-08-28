@@ -120,6 +120,12 @@ Na versão atual do projeto:
 - validação de cenários de sucesso e de erro;
 - execução automatizada da suíte por meio do **GitHub Actions**.
 
+## 📸 Demonstração
+
+Execução automatizada da suíte de testes no GitHub Actions, com **11 casos de teste aprovados e 100% de cobertura de código**.
+
+![Execução dos testes automatizados com Pytest no GitHub Actions](docs/testes-github-actions.png)
+
 ## 💡 Aprendizados
 
 O desenvolvimento deste projeto permitiu praticar conceitos relacionados à qualidade de software, incluindo criação e organização de casos de teste, validação de regras de negócio, tratamento de exceções, parametrização de cenários e análise de cobertura.
